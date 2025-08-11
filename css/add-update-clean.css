@@ -1,0 +1,157 @@
+@import url("design-system.css");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--background-secondary);
+}
+
+.form-container {
+  min-width: 500px;
+  min-height: 400px;
+  border-radius: var(--radius-lg);
+  background-color: var(--background-primary);
+  box-shadow: var(--shadow-lg);
+}
+
+form {
+  padding: var(--space-xl);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  width: 100%;
+  height: 100%;
+}
+
+form h2 {
+  text-transform: uppercase;
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--space-lg);
+  font-size: var(--font-size-xl);
+  color: var(--text-primary);
+}
+
+.input-data {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+  width: 100%;
+  margin-bottom: var(--space-lg);
+}
+
+.input-data input {
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  outline: none;
+  width: 100%;
+  font-size: var(--font-size-base);
+  transition: border-color var(--transition-normal);
+}
+
+.input-data input:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+.input-submitI have read the content of css/add-update.css. I will now remove all comments from this file and overwrite it with the cleaned content.
+
+<create_file>
+<path>css/add-update.css</path>
+<content>
+@import url("design-system.css");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--background-secondary);
+}
+
+.form-container {
+  min-width: 500px;
+  min-height: 400px;
+  border-radius: var(--radius-lg);
+  background-color: var(--background-primary);
+  box-shadow: var(--shadow-lg);
+}
+
+form {
+  padding: var(--space-xl);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  width: 100%;
+  height: 100%;
+}
+
+form h2 {
+  text-transform: uppercase;
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--space-lg);
+  font-size: var(--font-size-xl);
+  color: var(--text-primary);
+}
+
+.input-data {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+  width: 100%;
+  margin-bottom: var(--space-lg);
+}
+
+.input-data input {
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  outline: none;
+  width: 100%;
+  font-size: var(--font-size-base);
+  transition: border-color var(--transition-normal);
+}
+
+.input-data input:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+.input-submit {
+  width: 60%;
+}
+
+.submit {
+  width: 100%;
+  padding: var(--space-md) var(--space-xl);
+  border: none;
+  border-radius: var(--radius-xl);
+  color: var(--text-inverse);
+  cursor: pointer;
+  background-color: var(--primary-color);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-medium);
+  transition: background-color var(--transition-normal);
+}
+
+.submit:hover {
+  background-color: var(--primary-hover);
+}
